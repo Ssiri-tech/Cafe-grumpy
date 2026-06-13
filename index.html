@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CafeGrumpy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-center">
+      <img src="Images/grumpy-logo.webp" alt="logo">
+    </div>
+    <div class="nav-right">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <div class="cart-container">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span class="js-cart-quantity">0</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  
+  <div class="hero-section">
+    <div class="slides-wrapper">
+
+      <div class="slide active">
+        <div class="bg" style="background-image: url('cafe_bg.webp');"></div>
+        <div class="sub-section">
+          <h1 class="text">Just Add Water</h1>
+          <p class="small-para">Coffee, Anywhere.</p>
+          <button class="shop-btn">SHOP INSTANT</button>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="bg" style="background-image: url('Images/cafe_bg2.webp');"></div>
+        <div class="sub-section">
+          <h1 class="text">Your Daily Coffee</h1>
+          <p class="small-para">Roasted in Brooklyn.</p>
+          <button class="shop-btn">SHOP COFFEE</button>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="bg" style="background-image: url('Images/cafe_bg3.webp');"></div>
+        <div class="sub-section">
+          <h1 class="text">Ready To Drink</h1>
+          <p class="small-para">Grab one today.</p>
+          <button class="shop-btn">SHOP COLD BREW</button>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="arrow left-arrow" onclick="">&#8249;</button>
+    <button class="arrow right-arrow" onclick="">&#8250;</button>
+  </div>
+  
+  <!-- featured goods -->
+   
+   <section class="prod-section">
+
+      <div class="goods">
+        <p class="main-heading">FEATURED GOODS</p>
+      </div>
+
+      <div class="grid-section js-products-grid"></div>
+    </section>
+
+    <div class="goods-2">
+      <p class="main-heading-2">PRESS</p>
+    </div>
+
+    <div class="container">
+      <div class="left-content">
+        <h5>Mar 16th 2026</h5>
+        <p class="para1">City Pulse: Llanitos Abroad</p>
+        <p class="para2">watch the full segment on  GBC's City Pulse. ...</p>
+        <p class="btn1">Read More &rarr;</p>
+      </div>
+      <div class="right-content">
+        <h5>Jan 12th 2026</h5>
+        <p class="para1">16 Best Cafes in Brooklyn: The Ultimate Guide(2026)</p>
+        <p class="para2">It’s the perfect spot to sit and get some work done over an espresso. You’ll also want to try one o ...</p>
+        <p class="btn1">Read More &rarr;</p>
+      </div>
+    </div>
+
+    <!-- footer section -->
+
+    <footer class="footer-section">
+
+      <div class="flex1">
+        <img src="Images/footer-logo.png" alt="footer img" class="footer-logo">
+        <p class="footer-text">199 Diamond St</p>
+        <p class="footer-text">Brooklyn NY</p>
+        <p class="footer-text">11222</p>
+        <p class="number">718-383-0748</p>
+      </div>
+      
+
+      <div class="flex2">
+        <p class="location">Locations</p>
+        <div class="places">
+          <h5>GREENPOINT</h5>
+          <h5>PARK SLOPE</h5>
+          <h5>LOWER EAST SIDE</h5>
+          <h5>NOMAD</h5>
+          <h5>FASHION DISTRICT</h5>
+          <h5>GRAND CENTRAL TERMINAL</h5>
+          <h5>ROCKEFELLER CENTER</h5>
+          <h5>MANHATTAN WEST</h5>
+          <h5>FINANCIAL DISTRICT</h5>
+          <h5>WEEHAWKEN</h5>
+          <h5>CORAL GABLES</h5>
+        </div>
+      </div>
+
+      <div class="flex3"> 
+        <p class="categories">categories</p>
+        <div class="cat-names">
+          <h5>COFFEE</h5>
+          <h5>GIFTS</h5>
+          <h5>COLD BREW</h5>
+          <h5>MUGS & MORE</h5>
+          <h5>SUBSCRIPTIONS</h5>
+          <h5>CLOTHING</h5>
+          <h5>CLASSES</h5>
+          <h5>BREWING SUPPLIES</h5>
+        </div>
+      </div>
+    
+      <div class="flex4">
+        <p class="categories">Stay Connected</p>
+        <div class="footer-icons">
+          <i class="fa-brands fa-instagram insta"></i>
+          <i class="fa-brands fa-twitter x"></i>
+        </div>
+
+        <p class="categories">Subscribe</p>
+        <div>
+          <input type="text" placeholder="yourname@email.com" class="input-box">
+        </div>
+      </div>
+
+    </footer>
+
+    
+    <div id="overlay" onclick="hidePopUp()"></div>
+    
+<script src="data/cart.js"></script> 
+<script src="data/products.js"></script> 
+<script src="scripts/script.js"></script>
+
+
+</body>
+</html>
